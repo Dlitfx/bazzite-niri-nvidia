@@ -102,7 +102,7 @@ modules:
         - remmina-plugins-rdp
         # ========= END =========
         # -- url软件，需要定期维护 --
-        - https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.1/Rayburst-4.1.1-1.x86_64.rpm
+        - https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.2/Rayburst-4.1.2-1.x86_64.rpm
         - https://github.com/electerm/electerm/releases/download/v5.8.0/electerm-5.8.0-linux-x86_64.rpm
         # ========= END =========
         - chezmoi
