@@ -95,7 +95,10 @@ modules:
         #   chroot: fedora-44-x86_64
         - oak443/clash-verge-rev
     install:
+      allow-erasing: true
+      skip-broken: true
       packages:
+        - noopenh264
         # -- remmina和配套软件 --
         - remmina
         - remmina-plugins-vnc
